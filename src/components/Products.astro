@@ -19,7 +19,7 @@ const localizedProducts = products[locale];
           href={`https://${product.url}`}
           target="_blank"
           rel="noopener noreferrer"
-          class="product-card"
+          class:list={['product-card', { wide: product.status === 'open-source' }]}
           style={`--accent: ${product.accent}; --delay: ${index * 0.1}s`}
         >
           <div class="card-image">
@@ -39,6 +39,9 @@ const localizedProducts = products[locale];
                 {product.name}
                 {product.status === 'soon' && (
                   <span class="card-badge">{t(locale, 'productSoon')}</span>
+                )}
+                {product.status === 'open-source' && (
+                  <span class="card-badge">{t(locale, 'productOpenSource')}</span>
                 )}
               </h3>
               <span class="card-url">
@@ -88,36 +91,14 @@ const localizedProducts = products[locale];
     margin: 0 auto;
   }
 
+  // Desktop: two flagship products on top, three smaller cards below, and the open-source project as a full-width bar at the end.
   .products-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 1.5rem;
 
     @media (max-width: 900px) {
       grid-template-columns: 1fr;
-    }
-  }
-
-  // With an odd number of products the last card would sit alone in the left
-  // column. Let it span the row instead and lay it out side by side.
-  .product-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-
-    @media (min-width: 901px) {
-      flex-direction: row;
-
-      .card-image {
-        width: 52%;
-        flex-shrink: 0;
-        aspect-ratio: auto;
-        border-bottom: none;
-        border-right: 1px solid rgba(255, 255, 255, 0.06);
-      }
-
-      .card-content {
-        justify-content: center;
-        padding: 2rem;
-      }
     }
   }
 
@@ -248,6 +229,49 @@ const localizedProducts = products[locale];
     color: #64748b;
     white-space: nowrap;
     transition: color 0.2s ease;
+  }
+
+  @media (min-width: 901px) {
+    .product-card {
+      grid-column: span 2;
+
+      &:nth-child(-n + 2) {
+        grid-column: span 3;
+      }
+
+      // The smaller cards are too narrow for the name, the badge and the URL in one row.
+      &:nth-child(n + 3):not(.wide) .card-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+      }
+
+      &.wide {
+        grid-column: 1 / -1;
+        flex-direction: row;
+
+        .card-image {
+          width: 42%;
+          flex-shrink: 0;
+          aspect-ratio: 16 / 9;
+          border-bottom: none;
+          border-right: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .card-content {
+          justify-content: center;
+          padding: 1.5rem 2.25rem;
+        }
+
+        .card-description {
+          flex: none;
+        }
+
+        .card-tech {
+          margin-top: 0;
+        }
+      }
+    }
   }
 
   .card-description {

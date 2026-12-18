@@ -55,6 +55,7 @@ export const translations = {
     productsTitle: 'Moje produkty',
     productsSubtitle: 'Autorskie produkty, które zbudowałem od zera',
     productSoon: 'Wkrótce',
+    productOpenSource: 'Open source',
 
     // Footer
     footerCta: 'Stwórzmy razem coś niesamowitego',
@@ -122,6 +123,7 @@ export const translations = {
     productsTitle: 'My Products',
     productsSubtitle: 'Products of my own, built from the ground up',
     productSoon: 'Coming soon',
+    productOpenSource: 'Open source',
 
     // Footer
     footerCta: "Let's make something amazing together",

@@ -1,7 +1,17 @@
-// status: 'live'  - the product is open for signups
-//         'soon'  - the site is up but only collects launch notifications
+// status: 'live'  - the product is open for customers
+//         'soon'  - the site is up but the product has not launched yet
+//         'open-source' - a hobby project, the link goes to its public repository
 export const products = {
   pl: [
+    {
+      slug: 'voyeta',
+      name: 'Voyeta',
+      url: 'voyeta.eu',
+      status: 'live',
+      description: 'System operacyjny dla biur podróży. CRM, sprzedaż wypraw, umowy, faktury i automatyczne raporty TFG/TFP w jednej platformie, zamiast w arkuszu Excela.',
+      technologies: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'OpenAI', 'BullMQ'],
+      accent: '#0d9488'
+    },
     {
       slug: 'tfg-raport',
       name: 'tfgraport.pl',
@@ -24,7 +34,7 @@ export const products = {
       slug: 'nie-dla-normalnych',
       name: 'Nie dla normalnych',
       url: 'niedlanormalnych.pl',
-      status: 'live',
+      status: 'soon',
       description: 'Imprezowa gra karciana dla dorosłych. Gracie z telefonów, a telewizor czyta karty głosem lektora AI. Bez rejestracji i bez pudełka.',
       technologies: ['Next.js 15', 'NestJS', 'Socket.IO', 'PostgreSQL', 'Redis'],
       accent: '#eab308'
@@ -39,22 +49,31 @@ export const products = {
       accent: '#2563eb'
     },
     {
-      slug: 'voyeta',
-      name: 'Voyeta',
-      url: 'voyeta.eu',
-      status: 'soon',
-      description: 'System operacyjny dla biur podróży. CRM, sprzedaż wypraw, umowy, faktury i automatyczne raporty TFG/TFP w jednej platformie, zamiast w arkuszu Excela.',
-      technologies: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'OpenAI', 'BullMQ'],
-      accent: '#0d9488'
+      slug: 'mythkeeper',
+      name: 'Mythkeeper',
+      url: 'github.com/hazryn/mythkeeper',
+      status: 'open-source',
+      description: 'Papierowe RPG dla dwojga z Mistrzem Gry AI, który mówi, słucha i działa w całości na domowym komputerze. Telewizor jest stołem, a telefony kartami postaci.',
+      technologies: ['Nuxt', 'NestJS', 'FastAPI', 'Ollama', 'ComfyUI'],
+      accent: '#e5a04a'
     }
   ],
   en: [
+    {
+      slug: 'voyeta',
+      name: 'Voyeta',
+      url: 'voyeta.eu',
+      status: 'live',
+      description: 'An operating system for travel agencies. CRM, trip sales, contracts, invoices and automated TFG/TFP reporting in one platform instead of a spreadsheet.',
+      technologies: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'OpenAI', 'BullMQ'],
+      accent: '#0d9488'
+    },
     {
       slug: 'tfg-raport',
       name: 'tfgraport.pl',
       url: 'tfgraport.pl',
       status: 'live',
-      description: 'Upload scans, PDFs and invoice photos — AI reads the data, validates it and assembles a compliant contract report for the Polish Tourist Guarantee Fund.',
+      description: 'Upload scans, PDFs and invoice photos, and AI reads the data, validates it and assembles a compliant contract report for the Polish Tourist Guarantee Fund.',
       technologies: ['NestJS', 'Astro', 'PostgreSQL', 'OpenAI', 'Stripe'],
       accent: '#f59e0b'
     },
@@ -71,7 +90,7 @@ export const products = {
       slug: 'nie-dla-normalnych',
       name: 'Nie dla normalnych',
       url: 'niedlanormalnych.pl',
-      status: 'live',
+      status: 'soon',
       description: 'A party card game for adults. Players join from their phones while the TV reads every card aloud in an AI voice. No signup, no box.',
       technologies: ['Next.js 15', 'NestJS', 'Socket.IO', 'PostgreSQL', 'Redis'],
       accent: '#eab308'
@@ -86,13 +105,13 @@ export const products = {
       accent: '#2563eb'
     },
     {
-      slug: 'voyeta',
-      name: 'Voyeta',
-      url: 'voyeta.eu',
-      status: 'soon',
-      description: 'An operating system for travel agencies. CRM, trip sales, contracts, invoices and automated TFG/TFP reporting in one platform instead of a spreadsheet.',
-      technologies: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'OpenAI', 'BullMQ'],
-      accent: '#0d9488'
+      slug: 'mythkeeper',
+      name: 'Mythkeeper',
+      url: 'github.com/hazryn/mythkeeper',
+      status: 'open-source',
+      description: 'A tabletop RPG for two with an AI Game Master that speaks, listens and runs entirely on a home PC. The TV is the table and phones are the character sheets.',
+      technologies: ['Nuxt', 'NestJS', 'FastAPI', 'Ollama', 'ComfyUI'],
+      accent: '#e5a04a'
     }
   ]
 };
