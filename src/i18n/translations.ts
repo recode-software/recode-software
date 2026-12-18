@@ -57,6 +57,15 @@ export const translations = {
     productSoon: 'Wkrótce',
     productOpenSource: 'Open source',
 
+    // Snowmoth Games
+    gamesTitle: 'Snowmoth Games',
+    gamesSubtitle: 'Moje niezależne studio gier mobilnych.',
+    gamesVisit: 'Odwiedź snowmothgames.com',
+    gamesLive: 'W Google Play',
+    gamesSoon: 'Wkrótce',
+    gamesPlay: 'Pobierz z Google Play',
+    gamesMore: 'Więcej o grze',
+
     // Footer
     footerCta: 'Stwórzmy razem coś niesamowitego',
     footerHi: 'Zacznij od przywitania się',
@@ -124,6 +133,15 @@ export const translations = {
     productsSubtitle: 'Products of my own, built from the ground up',
     productSoon: 'Coming soon',
     productOpenSource: 'Open source',
+
+    // Snowmoth Games
+    gamesTitle: 'Snowmoth Games',
+    gamesSubtitle: 'My independent mobile game studio.',
+    gamesVisit: 'Visit snowmothgames.com',
+    gamesLive: 'On Google Play',
+    gamesSoon: 'Coming soon',
+    gamesPlay: 'Get it on Google Play',
+    gamesMore: 'More about the game',
 
     // Footer
     footerCta: "Let's make something amazing together",
