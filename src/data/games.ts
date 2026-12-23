@@ -18,6 +18,16 @@ export const games = {
       accent: '#38bdf8'
     },
     {
+      slug: 'tap-tap-seal',
+      name: 'Tap Tap Seal',
+      tagline: 'Jeden palec, jedna foka',
+      url: 'https://snowmothgames.com/games/tap-tap-seal/',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.taptapseal&hl=pl',
+      status: 'live',
+      description: 'Zręcznościowa gra na jeden palec. Tapnij, żeby foka podpłynęła w górę, omijaj kolumny i odkryj 20 podwodnych scenerii.',
+      accent: '#5eead4'
+    },
+    {
       slug: 'feudal-life',
       name: 'Feudal Life',
       tagline: 'Jedno życie. Cały ród.',
@@ -38,6 +48,16 @@ export const games = {
       status: 'live',
       description: 'A colourful match-3 puzzle game. Match fish, shells and starfish, help the seals and explore a map of icy islands.',
       accent: '#38bdf8'
+    },
+    {
+      slug: 'tap-tap-seal',
+      name: 'Tap Tap Seal',
+      tagline: 'One finger, one seal',
+      url: 'https://snowmothgames.com/en/games/tap-tap-seal/',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.taptapseal&hl=en',
+      status: 'live',
+      description: 'A one-finger arcade game. Tap to make the seal swim up, dodge the columns and discover 20 underwater settings.',
+      accent: '#5eead4'
     },
     {
       slug: 'feudal-life',
