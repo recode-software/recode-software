@@ -5,6 +5,9 @@ export const studioUrl = {
   en: 'https://snowmothgames.com/en/'
 };
 
+// The one place to change the Drumoria store link, both languages use it.
+const drumoriaPlayUrl = 'https://play.google.com/store/apps/details?id=com.snowmothgames.drumoria';
+
 export const games = {
   pl: [
     {
@@ -32,10 +35,20 @@ export const games = {
       name: 'Feudal Life',
       tagline: 'Jedno życie. Cały ród.',
       url: 'https://snowmothgames.com/games/feudal-life/',
-      playUrl: null,
-      status: 'soon',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.feudallife&hl=pl',
+      status: 'live',
       description: 'Tekstowy symulator życia w średniowiecznej Europie. Przeżyj życie od narodzin do starości i poprowadź swój ród przez pokolenia.',
       accent: '#d4a94e'
+    },
+    {
+      slug: 'drumoria',
+      name: 'Drumoria',
+      tagline: 'Wojownicy Pomarańczowego Słońca',
+      url: 'https://snowmothgames.com/games/drumoria/',
+      playUrl: `${drumoriaPlayUrl}&hl=pl`,
+      status: 'live',
+      description: 'Gra rytmiczna na czterech bębnach: DUM, BA, RA i KA. Wybijaj komendy, a plemię jednookich wojowników odpowie śpiewem i ruszy do walki przez 10 światów.',
+      accent: '#ff9f43'
     }
   ],
   en: [
@@ -64,10 +77,20 @@ export const games = {
       name: 'Feudal Life',
       tagline: 'One life. A whole dynasty.',
       url: 'https://snowmothgames.com/en/games/feudal-life/',
-      playUrl: null,
-      status: 'soon',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.feudallife&hl=en',
+      status: 'live',
       description: 'A text-based life simulator set in medieval Europe. Live a life from birth to old age and lead your house through the generations.',
       accent: '#d4a94e'
+    },
+    {
+      slug: 'drumoria',
+      name: 'Drumoria',
+      tagline: 'Warriors of the Orange Sun',
+      url: 'https://snowmothgames.com/en/games/drumoria/',
+      playUrl: `${drumoriaPlayUrl}&hl=en`,
+      status: 'live',
+      description: 'A rhythm game played on four drums: DUM, BA, RA and KA. Beat out commands and a tribe of one-eyed warriors sings back and fights its way through 10 worlds.',
+      accent: '#ff9f43'
     }
   ]
 };

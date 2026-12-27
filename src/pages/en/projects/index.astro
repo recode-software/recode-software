@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProjectCard from '../../../components/ProjectCard.astro';
+import Products from '../../../components/Products.astro';
+import SnowmothGames from '../../../components/SnowmothGames.astro';
 import Competencies from '../../../components/Competencies.astro';
 import { getLocaleFromUrl, t } from '../../../i18n/translations';
 
@@ -11,8 +13,6 @@ const allProjects = await getCollection('projects');
 const projects = allProjects.sort(
   (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
 );
-
-const subtitle = 'Selected works from my portfolio';
 ---
 
 <BaseLayout title={t(locale, 'projects')}>
@@ -20,7 +20,7 @@ const subtitle = 'Selected works from my portfolio';
     <div class="container">
       <div class="page-header">
         <h1 class="page-title">{t(locale, 'projectsTitle')}</h1>
-        <p class="page-subtitle">{subtitle}</p>
+        <p class="page-subtitle">{t(locale, 'projectsSubtitle')}</p>
       </div>
 
       <div class="projects-grid">
@@ -33,6 +33,8 @@ const subtitle = 'Selected works from my portfolio';
     </div>
   </section>
 
+  <Products />
+  <SnowmothGames />
   <Competencies />
 </BaseLayout>
 

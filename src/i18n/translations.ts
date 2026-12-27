@@ -45,6 +45,7 @@ export const translations = {
 
     // Projects
     projectsTitle: 'Projekty',
+    projectsSubtitle: 'Realizacje z mojego portfolio, własne produkty i gry',
     viewProject: 'Zobacz projekt',
     viewAllProjects: 'Zobacz wszystkie projekty',
     technologies: 'Technologie',
@@ -122,6 +123,7 @@ export const translations = {
 
     // Projects
     projectsTitle: 'Projects',
+    projectsSubtitle: 'Work from my portfolio, my own products and games',
     viewProject: 'View project',
     viewAllProjects: 'View all projects',
     technologies: 'Technologies',
