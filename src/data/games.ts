@@ -49,6 +49,17 @@ export const games = {
       status: 'live',
       description: 'Gra rytmiczna na czterech bębnach: DUM, BA, RA i KA. Wybijaj komendy, a plemię jednookich wojowników odpowie śpiewem i ruszy do walki przez 10 światów.',
       accent: '#ff9f43'
+    },
+    {
+      slug: 'plask',
+      name: 'Plask!',
+      tagline: 'Foka przez ulicę',
+      url: 'https://snowmothgames.com/games/plask/',
+      // After the release: status 'live' and playUrl for com.snowmothgames.plask
+      playUrl: null,
+      status: 'soon',
+      description: 'Zręcznościowa gra na jeden palec. Stuknij, a foka skoczy z głośnym plaskiem. Przeprowadź ją przez ulice, tory i lawę, odwiedź 9 krain i odkryj 100 fok.',
+      accent: '#ff8a7a'
     }
   ],
   en: [
@@ -91,6 +102,17 @@ export const games = {
       status: 'live',
       description: 'A rhythm game played on four drums: DUM, BA, RA and KA. Beat out commands and a tribe of one-eyed warriors sings back and fights its way through 10 worlds.',
       accent: '#ff9f43'
+    },
+    {
+      slug: 'plask',
+      name: 'Plask!',
+      tagline: 'A seal crosses the road',
+      url: 'https://snowmothgames.com/en/games/plask/',
+      // After the release: status 'live' and playUrl for com.snowmothgames.plask
+      playUrl: null,
+      status: 'soon',
+      description: 'A one-finger arcade game. Tap and the seal hops with a loud splat. Get it across roads, railway tracks and lava, visit 9 worlds and discover 100 seals.',
+      accent: '#ff8a7a'
     }
   ]
 };

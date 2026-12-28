@@ -166,6 +166,16 @@ const localizedGames = games[locale];
     }
   }
 
+  // With an odd number of games the last card fills the whole row, picture on the left.
+  @media (min-width: 801px) {
+    .game-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+  }
+
   .game-image {
     display: block;
     overflow: hidden;
