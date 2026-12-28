@@ -55,9 +55,8 @@ export const games = {
       name: 'Plask!',
       tagline: 'Foka przez ulicę',
       url: 'https://snowmothgames.com/games/plask/',
-      // After the release: status 'live' and playUrl for com.snowmothgames.plask
-      playUrl: null,
-      status: 'soon',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.plask&hl=pl',
+      status: 'live',
       description: 'Zręcznościowa gra na jeden palec. Stuknij, a foka skoczy z głośnym plaskiem. Przeprowadź ją przez ulice, tory i lawę, odwiedź 9 krain i odkryj 100 fok.',
       accent: '#ff8a7a'
     }
@@ -108,9 +107,8 @@ export const games = {
       name: 'Plask!',
       tagline: 'A seal crosses the road',
       url: 'https://snowmothgames.com/en/games/plask/',
-      // After the release: status 'live' and playUrl for com.snowmothgames.plask
-      playUrl: null,
-      status: 'soon',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.plask&hl=en',
+      status: 'live',
       description: 'A one-finger arcade game. Tap and the seal hops with a loud splat. Get it across roads, railway tracks and lava, visit 9 worlds and discover 100 seals.',
       accent: '#ff8a7a'
     }

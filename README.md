@@ -38,6 +38,10 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Deploy
+
+The site is on OVH web hosting. Build it with `npm run build`, check the list with `python3 scripts/deploy.py --dry-run`, then run `python3 scripts/deploy.py`. It uploads only new and changed files and never deletes anything on the server. The FTP credentials are read from `~/.secrets/ovh.env`, outside the repo.
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
