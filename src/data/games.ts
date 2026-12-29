@@ -59,6 +59,16 @@ export const games = {
       status: 'live',
       description: 'Zręcznościowa gra na jeden palec. Stuknij, a foka skoczy z głośnym plaskiem. Przeprowadź ją przez ulice, tory i lawę, odwiedź 9 krain i odkryj 100 fok.',
       accent: '#ff8a7a'
+    },
+    {
+      slug: 'fruu',
+      name: 'Fruu! Lot foki',
+      tagline: 'Mors skacze, foka leci',
+      url: 'https://snowmothgames.com/games/fruu/',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.fruu&hl=pl',
+      status: 'live',
+      description: 'Zręcznościowa gra o foce, która chce polatać. Mors skacze na deskę, a foka startuje jak z katapulty. Odbijaj ją od mew, chmur i balonów, zbieraj rybki i odwiedź 9 krain.',
+      accent: '#ffc857'
     }
   ],
   en: [
@@ -111,6 +121,16 @@ export const games = {
       status: 'live',
       description: 'A one-finger arcade game. Tap and the seal hops with a loud splat. Get it across roads, railway tracks and lava, visit 9 worlds and discover 100 seals.',
       accent: '#ff8a7a'
+    },
+    {
+      slug: 'fruu',
+      name: 'Fruu! Flying Seal',
+      tagline: 'The walrus jumps, the seal flies',
+      url: 'https://snowmothgames.com/en/games/fruu/',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.snowmothgames.fruu&hl=en',
+      status: 'live',
+      description: 'An arcade game about a seal that wants to fly. A walrus jumps on a plank and the seal takes off like from a catapult. Bounce off seagulls, clouds and balloons, collect fish and visit 9 lands.',
+      accent: '#ffc857'
     }
   ]
 };
